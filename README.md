@@ -8,9 +8,9 @@ If a game update renames these internals, nothing is changed and the log says `F
 
 The mod named in "Mod component actions are out of sync for mod X" is where the mismatch was noticed. It is not necessarily the cause.
 
-## Using this code
+## License
 
-Authors of Don't Starve Together mods may copy, adapt and distribute this code inside their own mods. For any other use, please ask first.
+[MIT](LICENSE). Anyone may use, change and distribute this code, including inside other mods, as long as the copyright and license notice stays with it.
 
 The Workshop item also contains icons and a preview image, which are left out of this repository.
 
