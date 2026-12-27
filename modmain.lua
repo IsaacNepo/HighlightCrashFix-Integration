@@ -113,6 +113,10 @@ local applied, setup_err = pcall(function()
         return ids
     end
 
+    -- Lua 5.1 can collect a function that debug.setupvalue has just stored in a local shared by several functions, and the
+    -- next call crashes. The game keeps this mod's environment, so a reference here keeps the function alive.
+    KEPT = CheckModComponentIds
+
     for _, target in ipairs(targets) do
         debug.setupvalue(target.owner, target.index, CheckModComponentIds)
     end

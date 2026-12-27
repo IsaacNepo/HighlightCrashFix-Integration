@@ -42,7 +42,7 @@ Everyone who joins downloads it automatically.
 Safe to add to an existing world.]]
 
 author = "Isaac"
-version = "1.0.8"
+version = "1.0.9"
 
 forumthread = ""
 
